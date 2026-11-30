@@ -2,6 +2,7 @@
 # modules/postgresql/variables.tf (storage tier, auto-grow, maintenance window, admin login, ...).
 # Inputs left unset (null) fall back to the module defaults.
 
+maintenance_window = { day_of_week = 0, start_hour = 2, start_minute = 0 }
 # ── Remote state ─────────────────────────────────────────────────────────────
 
 variable "tfe_organization" {
